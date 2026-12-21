@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/alexflint/go-arg v1.6.1 // CLI arg parsing
 	github.com/goccy/go-json v0.12.0 // Fast JSON parsing
-	github.com/valyala/fasthttp v1.82.0 // Fast HTTP requests
+	github.com/valyala/fasthttp v1.83.0 // Fast HTTP requests
 )
 
 require (
